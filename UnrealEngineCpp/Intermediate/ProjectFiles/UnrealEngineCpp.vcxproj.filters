@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\UnrealEngineCpp.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\UnrealEngineCpp.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\UnrealEngineCppEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\UnrealEngineCpp">
+      <UniqueIdentifier>{D2D6DCF4-08D3-35F5-88BE-D3422F8FFC24}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\UnrealEngineCpp\UnrealEngineCpp.Build.cs">
+      <Filter>Source\UnrealEngineCpp</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\UnrealEngineCpp\UnrealEngineCpp.cpp">
+      <Filter>Source\UnrealEngineCpp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\UnrealEngineCpp\UnrealEngineCpp.h">
+      <Filter>Source\UnrealEngineCpp</Filter>
+    </ClCompile>
+    <Filter Include="Source\UnrealEngineCpp\Private">
+      <UniqueIdentifier>{425B7F51-AE89-3D58-B6D4-973BA9544B3E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UnrealEngineCpp\Private\AssignmentActor.cpp">
+      <Filter>Source\UnrealEngineCpp\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\UnrealEngineCpp\Public">
+      <UniqueIdentifier>{45D03197-FAC2-3E01-8233-82CE4219E668}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\UnrealEngineCpp\Public\AssignmentActor.h">
+      <Filter>Source\UnrealEngineCpp\Public</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

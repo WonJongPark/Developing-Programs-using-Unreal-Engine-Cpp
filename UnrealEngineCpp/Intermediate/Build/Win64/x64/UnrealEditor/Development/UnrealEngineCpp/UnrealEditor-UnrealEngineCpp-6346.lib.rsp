@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-UnrealEngineCpp-6346.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEngineCppEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\AssignmentActor.gen.cpp.obj"
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\UnrealEngineCpp.init.gen.cpp.obj"
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\UnrealEngineCpp.cpp.obj"
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\AssignmentActor.cpp.obj"
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\PerModuleInline.gen.cpp.obj"
+"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\Default.rc2.res"
+/OUT:"D:\nbc\assignment\UnrealEngineCpp\UnrealEngineCpp\Intermediate\Build\Win64\x64\UnrealEditor\Development\UnrealEngineCpp\UnrealEditor-UnrealEngineCpp-6346.lib"

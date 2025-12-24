@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/nbc/assignment/UnrealEngineCpp/UnrealEngineCpp/Content/StarterContent/HDRI/HDRI_Epic_Courtyard_Daylight.uasset",
+				"D:/nbc/assignment/UnrealEngineCpp/UnrealEngineCpp/Content/Levels/L_NewMap.umap",
+				"D:/nbc/assignment/UnrealEngineCpp/UnrealEngineCpp/Content/Blueprints/BP_AssignmentActor.uasset"
+			]
+		}
+	]
+}

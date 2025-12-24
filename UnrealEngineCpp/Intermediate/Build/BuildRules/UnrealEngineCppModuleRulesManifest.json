@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\nbc\\assignment\\UnrealEngineCpp\\UnrealEngineCpp\\Source\\UnrealEngineCpp\\UnrealEngineCpp.Build.cs",
+		"D:\\nbc\\assignment\\UnrealEngineCpp\\UnrealEngineCpp\\Source\\UnrealEngineCpp.Target.cs",
+		"D:\\nbc\\assignment\\UnrealEngineCpp\\UnrealEngineCpp\\Source\\UnrealEngineCppEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

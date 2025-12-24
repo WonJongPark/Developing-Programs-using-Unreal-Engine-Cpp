@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "UnrealEngineCpp",
+			"Path": "..\\Source\\UnrealEngineCpp.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "UnrealEngineCppEditor",
+			"Path": "..\\Source\\UnrealEngineCppEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

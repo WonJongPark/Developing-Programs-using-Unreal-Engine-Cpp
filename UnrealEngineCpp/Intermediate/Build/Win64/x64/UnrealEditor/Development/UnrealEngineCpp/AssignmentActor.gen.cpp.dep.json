@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\nbc\\assignment\\unrealenginecpp\\unrealenginecpp\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealenginecpp\\uht\\assignmentactor.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\nbc\\assignment\\unrealenginecpp\\unrealenginecpp\\intermediate\\build\\win64\\x64\\unrealenginecppeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\nbc\\assignment\\unrealenginecpp\\unrealenginecpp\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\unrealenginecpp\\definitions.unrealenginecpp.h",
+            "d:\\nbc\\assignment\\unrealenginecpp\\unrealenginecpp\\source\\unrealenginecpp\\public\\assignmentactor.h",
+            "d:\\nbc\\assignment\\unrealenginecpp\\unrealenginecpp\\intermediate\\build\\win64\\unrealeditor\\inc\\unrealenginecpp\\uht\\assignmentactor.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
